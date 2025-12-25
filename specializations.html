@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наши специализации | R-top</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/desktop.css">
+    <link rel="stylesheet" href="css/mobile.css">
+    <link rel="stylesheet" href="css/specializations.css">
+</head>
+<body>
+<!-- Шапка -->
+<header>
+    <div class="container">
+        <div class="header-content">
+            <a href="index.html" class="logo">R<span>-top</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html#services">Услуги</a></li>
+                <li><a href="specializations.html" class="active">Специализации</a></li>
+                <li><a href="index.html#faq">FAQ</a></li>
+                <li><a href="index.html#advantages">Преимущества</a></li>
+                <li><a href="index.html#about">О компании</a></li>
+                <li><a href="banners.html">Баннеры</a></li>
+                <li><a href="index.html#contact">Контакты</a></li>
+            </ul>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Мобильное меню -->
+        <ul class="mobile-nav" id="mobileNav">
+            <li><a href="index.html#services">Услуги</a></li>
+            <li><a href="specializations.html" class="active">Специализации</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="index.html#advantages">Преимущества</a></li>
+            <li><a href="index.html#about">О компании</a></li>
+            <li><a href="banners.html">Баннеры</a></li>
+            <li><a href="index.html#contact">Контакты</a></li>
+            <li><a href="#" class="cta-button" id="openModalMobile">Заказать услугу</a></li>
+        </ul>
+    </div>
+</header>
+
+<!-- Герой-секция для страницы специализаций -->
+<section class="hero specializations-hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1>Наши специализации</h1>
+            <p>Мы предлагаем полный спектр услуг в области веб-разработки и цифрового маркетинга. Каждое направление возглавляют эксперты с опытом работы более 10 лет.</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">20+</div>
+                    <div class="stat-text">лет на рынке</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">150+</div>
+                    <div class="stat-text">успешных проектов</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">30+</div>
+                    <div class="stat-text">специалистов</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Основные специализации -->
+<section class="main-specializations">
+    <div class="container">
+        <h2 class="section-title">Ключевые направления</h2>
+        <p class="section-subtitle">Мы сфокусированы на четырех основных направлениях, которые охватывают полный цикл разработки и продвижения цифровых продуктов.</p>
+
+        <div class="specialization-cards">
+            <!-- SEO -->
+            <div class="spec-card seo-card">
+                <div class="spec-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>SEO-оптимизация</h3>
+                <p class="spec-description">Комплексное продвижение сайтов в поисковых системах для увеличения органического трафика.</p>
+
+                <div class="spec-details">
+                    <h4>Что мы делаем:</h4>
+                    <ul>
+                        <li>Технический SEO-аудит сайта</li>
+                        <li>Оптимизация контента и мета-тегов</li>
+                        <li>Построение ссылочной массы</li>
+                        <li>Локальное SEO для бизнеса</li>
+                        <li>Анализ и отчётность</li>
+                    </ul>
+
+                    <h4>Инструменты:</h4>
+                    <div class="tools">
+                        <span class="tool">Google Analytics</span>
+                        <span class="tool">Google Search Console</span>
+                        <span class="tool">Ahrefs</span>
+                        <span class="tool">Screaming Frog</span>
+                    </div>
+
+                    <div class="spec-stats">
+                        <div class="spec-stat">
+                            <div class="stat-value">+40-150%</div>
+                            <div class="stat-label">рост трафика</div>
+                        </div>
+                        <div class="spec-stat">
+                            <div class="stat-value">3-12 мес.</div>
+                            <div class="stat-label">срок выхода в ТОП</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Дизайн и брендинг -->
+            <div class="spec-card design-card">
+                <div class="spec-icon">
+                    <i class="fas fa-palette"></i>
+                </div>
+                <h3>Дизайн и брендинг</h3>
+                <p class="spec-description">Создание уникального визуального образа компании, который выделит вас среди конкурентов.</p>
+
+                <div class="spec-details">
+                    <h4>Что мы делаем:</h4>
+                    <ul>
+                        <li>Разработка логотипа и фирменного стиля</li>
+                        <li>UI/UX дизайн сайтов и приложений</li>
+                        <li>Создание презентаций и полиграфии</li>
+                        <li>Дизайн для социальных сетей</li>
+                        <li>Айдентика и гайдлайны</li>
+                    </ul>
+
+                    <h4>Инструменты:</h4>
+                    <div class="tools">
+                        <span class="tool">Figma</span>
+                        <span class="tool">Adobe Creative Cloud</span>
+                        <span class="tool">Sketch</span>
+                        <span class="tool">InVision</span>
+                    </div>
+
+                    <div class="spec-stats">
+                        <div class="spec-stat">
+                            <div class="stat-value">5-20 дней</div>
+                            <div class="stat-label">сроки проекта</div>
+                        </div>
+                        <div class="spec-stat">
+                            <div class="stat-value">3 варианта</div>
+                            <div class="stat-label">концепции на выбор</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Разработка -->
+            <div class="spec-card development-card">
+                <div class="spec-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3>Веб-разработка</h3>
+                <p class="spec-description">Создание современных, быстрых и безопасных сайтов любого уровня сложности.</p>
+
+                <div class="spec-details">
+                    <h4>Что мы делаем:</h4>
+                    <ul>
+                        <li>Разработка на Tilda (от 7 дней)</li>
+                        <li>Корпоративные сайты и порталы</li>
+                        <li>Интернет-магазины и CRM</li>
+                        <li>Мобильные приложения</li>
+                        <li>Техническая поддержка</li>
+                    </ul>
+
+                    <h4>Технологии:</h4>
+                    <div class="tools">
+                        <span class="tool">HTML5/CSS3/JS</span>
+                        <span class="tool">React/Vue.js</span>
+                        <span class="tool">PHP/Python</span>
+                        <span class="tool">WordPress/Tilda</span>
+                    </div>
+
+                    <div class="spec-stats">
+                        <div class="spec-stat">
+                            <div class="stat-value">от 7 дней</div>
+                            <div class="stat-label">экспресс-разработка</div>
+                        </div>
+                        <div class="spec-stat">
+                            <div class="stat-value">12 мес.</div>
+                            <div class="stat-label">гарантия на код</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SMM и реклама -->
+            <div class="spec-card smm-card">
+                <div class="spec-icon">
+                    <i class="fas fa-bullhorn"></i>
+                </div>
+                <h3>SMM и реклама</h3>
+                <p class="spec-description">Продвижение бизнеса в социальных сетях и настройка эффективной рекламы.</p>
+
+                <div class="spec-details">
+                    <h4>Что мы делаем:</h4>
+                    <ul>
+                        <li>Стратегия продвижения в соцсетях</li>
+                        <li>Настройка таргетированной рекламы</li>
+                        <li>Контекстная реклама (Яндекс.Директ, Google Ads)</li>
+                        <li>Создание контента и ведение сообществ</li>
+                        <li>Аналитика и оптимизация кампаний</li>
+                    </ul>
+
+                    <h4>Инструменты:</h4>
+                    <div class="tools">
+                        <span class="tool">Facebook Ads</span>
+                        <span class="tool">Google Ads</span>
+                        <span class="tool">ВКонтакте</span>
+                        <span class="tool">Telegram</span>
+                    </div>
+
+                    <div class="spec-stats">
+                        <div class="spec-stat">
+                            <div class="stat-value">-25%</div>
+                            <div class="stat-label">стоимость лида</div>
+                        </div>
+                        <div class="spec-stat">
+                            <div class="stat-value">3-5 дней</div>
+                            <div class="stat-label">запуск кампании</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Процесс работы -->
+<section class="work-process">
+    <div class="container">
+        <h2 class="section-title">Как мы работаем</h2>
+        <p class="section-subtitle">Четкий процесс, который гарантирует качество и соблюдение сроков на каждом этапе.</p>
+
+        <div class="process-steps">
+            <div class="process-step">
+                <div class="step-number">01</div>
+                <div class="step-content">
+                    <h3>Анализ и планирование</h3>
+                    <p>Изучаем ваш бизнес, цели и целевую аудиторию. Разрабатываем стратегию и план работ.</p>
+                    <ul>
+                        <li>Брифование и аналитика</li>
+                        <li>Анализ конкурентов</li>
+                        <li>Разработка ТЗ</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="process-step">
+                <div class="step-number">02</div>
+                <div class="step-content">
+                    <h3>Дизайн и прототипирование</h3>
+                    <p>Создаем прототипы и дизайн-концепции. Согласовываем визуальную часть проекта.</p>
+                    <ul>
+                        <li>Создание прототипов</li>
+                        <li>Разработка дизайна</li>
+                        <li>Утверждение макетов</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="process-step">
+                <div class="step-number">03</div>
+                <div class="step-content">
+                    <h3>Разработка</h3>
+                    <p>Программируем функционал, интегрируем системы, проводим тестирование.</p>
+                    <ul>
+                        <li>Верстка и программирование</li>
+                        <li>Интеграция с системами</li>
+                        <li>Тестирование и отладка</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="process-step">
+                <div class="step-number">04</div>
+                <div class="step-content">
+                    <h3>Запуск и поддержка</h3>
+                    <p>Размещаем проект на хостинге, обучаем пользователей, обеспечиваем поддержку.</p>
+                    <ul>
+                        <li>Размещение на хостинге</li>
+                        <li>Обучение и документация</li>
+                        <li>Техническая поддержка</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Технологии -->
+<section class="technologies">
+    <div class="container">
+        <h2 class="section-title">Технологии и инструменты</h2>
+        <p class="section-subtitle">Мы используем современный стек технологий, который подбирается индивидуально под каждый проект.</p>
+
+        <div class="tech-categories">
+            <div class="tech-category">
+                <h3><i class="fas fa-desktop"></i> Фронтенд</h3>
+                <div class="tech-stack">
+                    <div class="tech-item">
+                        <div class="tech-icon">HTML</div>
+                        <div class="tech-name">HTML</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon">CSS</div>
+                        <div class="tech-name">CSS/SCSS</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon">JS</div>
+                        <div class="tech-name">JavaScript</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon">R</div>
+                        <div class="tech-name">React</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon">V</div>
+                        <div class="tech-name">Vue.js</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tech-category">
+                <h3><i class="fas fa-server"></i> Бэкенд</h3>
+                <div class="tech-stack">
+                    <div class="tech-item">
+                        <div class="tech-icon">P</div>
+                        <div class="tech-name">PHP</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon">Py</div>
+                        <div class="tech-name">Python</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon">N</div>
+                        <div class="tech-name">Node.js</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon">SQL</div>
+                        <div class="tech-name">MySQL</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon">PG</div>
+                        <div class="tech-name">PostgreSQL</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tech-category">
+                <h3><i class="fas fa-cube"></i> CMS и платформы</h3>
+                <div class="tech-stack">
+                    <div class="tech-item">
+                        <div class="tech-icon">W</div>
+                        <div class="tech-name">WordPress</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon">T</div>
+                        <div class="tech-name">Tilda</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon">1C</div>
+                        <div class="tech-name">1C-Битрикс</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon">OC</div>
+                        <div class="tech-name">OpenCart</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon">WC</div>
+                        <div class="tech-name">WooCommerce</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA секция -->
+<section class="specializations-cta">
+    <div class="container">
+        <div class="cta-content">
+            <h2>Готовы начать проект?</h2>
+            <p>Оставьте заявку, и наши специалисты свяжутся с вами для бесплатной консультации. Мы подберем оптимальное решение под ваши задачи и бюджет.</p>
+            <div class="cta-buttons">
+                <button class="cta-button" id="openModalSpecializations">Обсудить проект</button>
+                <a href="index.html#contact" class="secondary-button">Связаться с нами</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Подвал -->
+<footer id="contact">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>R-top</h3>
+                <p>Веб-разработка и продвижение в интернет. 20 лет опыта в создании и продвижении цифровых решений для бизнеса.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Специализации</h3>
+                <ul>
+                    <li><a href="#seo">SEO-оптимизация</a></li>
+                    <li><a href="#design">Дизайн и брендинг</a></li>
+                    <li><a href="#development">Веб-разработка</a></li>
+                    <li><a href="#smm">SMM и реклама</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Контакты</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +7 (999) 123-45-67</li>
+                    <li><i class="fas fa-envelope"></i> info@r-top.ru</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Москва, ул. Примерная, д. 10</li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Быстрая связь</h3>
+                <p>Есть вопрос или хотите заказать услугу? Оставьте заявку, и мы свяжемся с вами в ближайшее время.</p>
+                <button class="cta-button" id="openModalFooter">Оставить заявку</button>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2023 R-top. Все права защищены. <a href="index.html">Главная</a> | <a href="banners.html">Баннеры</a></p>
+        </div>
+    </div>
+</footer>
+
+<!-- Модальное окно -->
+<div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+        <button class="close-modal" id="closeModal">&times;</button>
+        <h2>Обсудить проект</h2>
+        <form id="specializationsForm">
+            <div class="form-group">
+                <label for="spec-name">Ваше имя *</label>
+                <input type="text" id="spec-name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="spec-phone">Телефон *</label>
+                <input type="tel" id="spec-phone" name="phone" required>
+            </div>
+
+            <div class="form-group">
+                <label for="spec-service">Интересующая специализация *</label>
+                <select id="spec-service" name="service" required>
+                    <option value="" disabled selected>Выберите специализацию</option>
+                    <option value="SEO-оптимизация">SEO-оптимизация</option>
+                    <option value="Дизайн и брендинг">Дизайн и брендинг</option>
+                    <option value="Веб-разработка">Веб-разработка</option>
+                    <option value="SMM и реклама">SMM и реклама</option>
+                    <option value="Комплексное решение">Комплексное решение</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="spec-budget">Бюджет проекта</label>
+                <select id="spec-budget" name="budget">
+                    <option value="" selected>Не определен</option>
+                    <option value="до 50 тыс. руб.">до 50 тыс. руб.</option>
+                    <option value="50-100 тыс. руб.">50-100 тыс. руб.</option>
+                    <option value="100-300 тыс. руб.">100-300 тыс. руб.</option>
+                    <option value="300+ тыс. руб.">300+ тыс. руб.</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="spec-message">Опишите ваш проект</label>
+                <textarea id="spec-message" name="message" placeholder="Расскажите о вашем бизнесе, целях проекта и пожеланиях"></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Отправить заявку</button>
+        </form>
+    </div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/modal.js"></script>
+<script src="js/specializations.js"></script>
+</body>
+</html>

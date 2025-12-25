@@ -1,0 +1,201 @@
+/* Мобильная адаптация */
+@media (max-width: 992px) {
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .mobile-menu-btn {
+        display: block;
+    }
+
+    .mobile-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+        flex-direction: column;
+        padding: 20px 36px;
+    }
+
+    .mobile-nav.active {
+        display: flex;
+    }
+
+    .mobile-nav li {
+        margin: 10px 0;
+    }
+
+    .mobile-nav a {
+        display: block;
+        padding: 5px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    /* Адаптация баннеров для мобильных */
+    .banner-468x60, .banner-728x90 {
+        transform: scale(0.8);
+        transform-origin: center;
+    }
+
+    /* Адаптация FAQ */
+    .faq-title {
+        font-size: 30px;
+    }
+
+    .faq-question-text {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 60px 0;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .info-card, .spec-item, .advantage-item {
+        padding: 20px;
+    }
+
+    /* Модальное окно на мобильных */
+    .modal {
+        padding: 20px;
+        max-width: 95%;
+    }
+
+    .form-group input, .form-group select, .form-group textarea {
+        padding: 10px;
+        font-size: 15px;
+    }
+
+    /* Адаптация баннеров для маленьких экранов */
+    .banner-468x60 {
+        transform: scale(0.7);
+    }
+
+    .banner-728x90 {
+        transform: scale(0.6);
+    }
+
+    .banner-small-text {
+        font-size: 16px;
+    }
+
+    .banner-large-text {
+        font-size: 20px;
+    }
+
+    /* Адаптация FAQ */
+    .faq-title {
+        font-size: 26px;
+    }
+
+    .faq-subtitle {
+        font-size: 16px;
+    }
+
+    .faq-question {
+        padding: 15px 20px;
+    }
+
+    .faq-question-text {
+        font-size: 15px;
+    }
+
+    .faq-answer {
+        padding: 0 20px;
+    }
+
+    .faq-item.active .faq-answer {
+        padding: 0 20px 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero {
+        padding: 120px 0 50px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .cta-button {
+        padding: 12px 24px;
+    }
+
+    .footer-column {
+        min-width: 100%;
+    }
+
+    /* Баннеры на очень маленьких экранах */
+    .banner-468x60 {
+        transform: scale(0.6);
+    }
+
+    .banner-728x90 {
+        transform: scale(0.5);
+    }
+
+    .banners-container {
+        gap: 10px;
+    }
+
+    .banner-small-text {
+        font-size: 11px;
+    }
+
+    .banner-large-text {
+        font-size: 18px;
+        left: 15px;
+    }
+
+    /* Адаптация FAQ */
+    .faq-title {
+        font-size: 22px;
+    }
+
+    .faq-subtitle {
+        font-size: 14px;
+    }
+
+    .faq-question {
+        padding: 12px 15px;
+    }
+
+    .faq-number {
+        font-size: 16px;
+        min-width: 25px;
+    }
+
+    .faq-question-text {
+        font-size: 14px;
+        margin-left: 15px;
+    }
+
+    .faq-answer {
+        padding: 0 15px;
+    }
+
+    .faq-item.active .faq-answer {
+        padding: 0 15px 15px;
+    }
+}

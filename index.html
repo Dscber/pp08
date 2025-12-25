@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R-top - Веб-разработка и продвижение</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/desktop.css">
+    <link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+<!-- Шапка -->
+<header>
+    <div class="container">
+        <div class="header-content">
+            <a href="#" class="logo">R<span>-top</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="specializations.html">Специализация</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#advantages">Преимущества</a></li>
+                <li><a href="#about">О компании</a></li>
+                <li><a href="#banners">Баннеры</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Мобильное меню -->
+        <ul class="mobile-nav" id="mobileNav">
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="specializations.html">Специализация</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#advantages">Преимущества</a></li>
+            <li><a href="#about">О компании</a></li>
+            <li><a href="#banners">Баннеры</a></li>
+            <li><a href="#contact">Контакты</a></li>
+            <li><a href="#" class="cta-button" id="openModalMobile">Заказать услугу</a></li>
+        </ul>
+    </div>
+</header>
+
+<!-- Герой-секция -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1>Веб-разработка и продвижение в интернет</h1>
+            <p>Разрабатываем уникальные сайты и продвигаем их в диджитал-пространстве, увеличивая узнаваемость и прибыль вашего бизнеса. 20 лет опыта в разработке и продвижении сайтов.</p>
+            <button class="cta-button" id="openModal">Заказать услугу</button>
+        </div>
+    </div>
+</section>
+
+<!-- Информационные блоки о компании -->
+<section id="about">
+    <div class="container">
+        <h2 class="section-title">О компании R-top</h2>
+        <div class="info-blocks">
+            <div class="info-card">
+                <i class="fas fa-history"></i>
+                <h3>20 лет опыта</h3>
+                <p>Более двух десятилетий успешной работы в сфере веб-разработки и цифрового маркетинга. Мы помогаем бизнесу расти в онлайн-пространстве.</p>
+            </div>
+
+            <div class="info-card">
+                <i class="fas fa-users"></i>
+                <h3>Профессиональная команда</h3>
+                <p>Наша команда состоит из опытных разработчиков, дизайнеров, SEO-специалистов и маркетологов, работающих как единый организм.</p>
+            </div>
+
+            <div class="info-card">
+                <i class="fas fa-award"></i>
+                <h3>Комплексный подход</h3>
+                <p>Предлагаем полный цикл услуг: от разработки сайта и фирменного стиля до продвижения и технической поддержки.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Специализация -->
+<section class="specializations" id="specializations">
+    <div class="container">
+        <h2 class="section-title">Наши специализации</h2>
+        <div class="spec-grid">
+            <div class="spec-item">
+                <h3>SEO</h3>
+                <ul>
+                    <li>Аудит сайта</li>
+                    <li>Оптимизация контента</li>
+                    <li>Техническая SEO-оптимизация</li>
+                    <li>Продвижение в поисковых системах</li>
+                </ul>
+            </div>
+
+            <div class="spec-item">
+                <h3>Дизайн и брендинг</h3>
+                <ul>
+                    <li>Создание логотипов</li>
+                    <li>Разработка фирменного стиля</li>
+                    <li>UI/UX дизайн</li>
+                    <li>Дизайн сайтов и приложений</li>
+                </ul>
+            </div>
+
+            <div class="spec-item">
+                <h3>Разработка</h3>
+                <ul>
+                    <li>Сайты на Tilda (от 7 дней)</li>
+                    <li>Корпоративные сайты</li>
+                    <li>Интернет-магазины</li>
+                    <li>Техническая поддержка</li>
+                </ul>
+            </div>
+
+            <div class="spec-item">
+                <h3>SMM и реклама</h3>
+                <ul>
+                    <li>Таргетированная реклама</li>
+                    <li>Контекстная реклама</li>
+                    <li>Продвижение в соцсетях</li>
+                    <li>Создание контента</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Услуги -->
+<section id="services">
+    <div class="container">
+        <h2 class="section-title">Наши услуги</h2>
+        <div class="info-blocks">
+            <div class="info-card">
+                <i class="fas fa-code"></i>
+                <h3>Разработка сайтов</h3>
+                <p>Создаем сайты любой сложности: от лендингов и сайтов-визиток до корпоративных порталов и интернет-магазинов.</p>
+            </div>
+
+            <div class="info-card">
+                <i class="fas fa-chart-line"></i>
+                <h3>Продвижение</h3>
+                <p>Комплексное продвижение сайтов: SEO-оптимизация, контекстная реклама, SMM. Увеличиваем трафик и конверсии.</p>
+            </div>
+
+            <div class="info-card">
+                <i class="fas fa-palette"></i>
+                <h3>Дизайн</h3>
+                <p>Разрабатываем уникальный дизайн, который выделит ваш бренд и улучшит пользовательский опыт.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ блок -->
+<section class="faq-section" id="faq">
+    <div class="container">
+        <div class="faq-header">
+            <div class="faq-subtitle">ЧАСТО ЗАДАВАЕМЫЕ ВОПРОСЫ</div>
+            <h2 class="faq-title">KNOWLEDGE BASE</h2>
+        </div>
+
+        <div class="faq-container">
+            <!-- Вопрос 1 -->
+            <div class="faq-item active">
+                <div class="faq-question">
+                    <div class="faq-number">01</div>
+                    <div class="faq-question-text">Сколько времени занимает разработка проекта?</div>
+                    <div class="faq-toggle">+</div>
+                </div>
+                <div class="faq-answer">
+                    <p>Сроки зависят от сложности задачи. Landing Page - от 10 рабочих дней. Сложный корпоративный сайт или интернет-магазин - от 1,5 до 3 месяцев. Мы всегда фиксируем этапы в договоре.</p>
+                    <p>Для каждого проекта мы разрабатываем индивидуальный план работ с четкими сроками выполнения каждого этапа. Это позволяет контролировать процесс и своевременно информировать клиента о прогрессе.</p>
+                </div>
+            </div>
+
+            <!-- Вопрос 2 -->
+            <div class="faq-item">
+                <div class="faq-question">
+                    <div class="faq-number">02</div>
+                    <div class="faq-question-text">Какие технологии вы используете в работе?</div>
+                    <div class="faq-toggle">+</div>
+                </div>
+                <div class="faq-answer">
+                    <p>Мы используем современный стек технологий, который подбирается индивидуально под каждый проект:</p>
+                    <ul>
+                        <li><strong>Для сайтов:</strong> HTML5, CSS3, JavaScript, React, Vue.js, PHP, WordPress, Tilda</li>
+                        <li><strong>Для интернет-магазинов:</strong> 1С-Битрикс, OpenCart, WooCommerce</li>
+                        <li><strong>Для мобильных приложений:</strong> React Native, Flutter</li>
+                        <li><strong>Для серверной части:</strong> Node.js, Python, MySQL, PostgreSQL</li>
+                    </ul>
+                    <p>При выборе технологий мы учитываем требования проекта, бюджет и сроки реализации.</p>
+                </div>
+            </div>
+
+            <!-- Вопрос 3 -->
+            <div class="faq-item">
+                <div class="faq-question">
+                    <div class="faq-number">03</div>
+                    <div class="faq-question-text">Входит ли SEO-оптимизация в стоимость разработки?</div>
+                    <div class="faq-toggle">+</div>
+                </div>
+                <div class="faq-answer">
+                    <p>Базовая SEO-оптимизация включена в стоимость разработки каждого сайта. Она включает:</p>
+                    <ul>
+                        <li>Техническую оптимизацию (скорость загрузки, мобильная адаптивность)</li>
+                        <li>Семантическую разметку (Schema.org)</li>
+                        <li>Оптимизацию мета-тегов (title, description)</li>
+                        <li>Создание карты сайта (sitemap.xml)</li>
+                        <li>Настройку файла robots.txt</li>
+                    </ul>
+                    <p>Полноценное SEO-продвижение с анализом конкурентов, подбором ключевых слов, созданием контента и внешней оптимизацией - это отдельная услуга, которую можно заказать дополнительно.</p>
+                </div>
+            </div>
+
+            <!-- Вопрос 4 -->
+            <div class="faq-item">
+                <div class="faq-question">
+                    <div class="faq-number">04</div>
+                    <div class="faq-question-text">Работаете ли вы с клиентами из других стран?</div>
+                    <div class="faq-toggle">+</div>
+                </div>
+                <div class="faq-answer">
+                    <p>Да, мы успешно работаем с клиентами из различных стран, включая США, Канаду, страны Европы и Азии. Для международных проектов мы предлагаем:</p>
+                    <ul>
+                        <li>Разработку мультиязычных сайтов</li>
+                        <li>Адаптацию контента под целевую аудиторию</li>
+                        <li>Интеграцию с международными платежными системами</li>
+                        <li>Настройку SEO для иностранных поисковых систем</li>
+                        <li>Учет временных зон при планировании встреч</li>
+                    </ul>
+                    <p>Мы свободно общаемся на английском языке и готовы проводить встречи в удобное для вас время.</p>
+                </div>
+            </div>
+
+            <!-- Вопрос 5 -->
+            <div class="faq-item">
+                <div class="faq-question">
+                    <div class="faq-number">05</div>
+                    <div class="faq-question-text">Как происходит оплата услуг?</div>
+                    <div class="faq-toggle">+</div>
+                </div>
+                <div class="faq-answer">
+                    <p>Мы предлагаем гибкую систему оплаты, которая зависит от сложности и сроков проекта:</p>
+                    <ul>
+                        <li><strong>Для небольших проектов:</strong> предоплата 50%, остальные 50% после сдачи проекта</li>
+                        <li><strong>Для средних проектов:</strong> поэтапная оплата (30% - начало работы, 40% - сдача макета, 30% - завершение)</li>
+                        <li><strong>Для крупных проектов:</strong> индивидуальный график платежей, привязанный к ключевым этапам</li>
+                    </ul>
+                    <p>Мы принимаем оплату банковским переводом, через платежные системы, а также криптовалютой. Для постоянных клиентов предусмотрены специальные условия и скидки.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Баннеры -->
+<section class="banners-section" id="banners">
+    <div class="container">
+        <h2 class="section-title">Наши рекламные баннеры</h2>
+        <p style="text-align: center; margin-bottom: 20px;">Примеры анимированных баннеров для рекламных кампаний</p>
+
+        <div class="banners-container">
+            <!-- Баннер 468x60 -->
+            <div class="banner banner-468x60">
+                <div class="banner-content banner-small">
+                    <div class="banner-small-text">R-top: Сайты, которые работают на ваш бизнес!</div>
+                </div>
+            </div>
+
+            <!-- Баннер 728x90 -->
+            <div class="banner banner-728x90">
+                <div class="banner-content banner-large">
+                    <div class="banner-large-content">
+                        <div class="banner-large-text">ВЕБ-РАЗРАБОТКА <span class="banner-large-highlight">R-top</span> | 20 ЛЕТ ОПЫТА | САЙТЫ НА TILDA ОТ 7 ДНЕЙ</div>
+                        <div class="banner-large-animation"></div>
+                        <div class="pulse-dot"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Преимущества -->
+<section class="advantages" id="advantages">
+    <div class="container">
+        <h2 class="section-title">Наши преимущества</h2>
+        <div class="advantage-item">
+            <h3>Экспресс-разработка на Tilda от 7 дней</h3>
+            <p>Быстро и качественно делаем сайты на Tilda. Идеальный вариант для быстрого старта и реализации каталога, сайта-визитки или интернет-магазина.</p>
+        </div>
+
+        <div class="advantage-item">
+            <h3>Комплексное продвижение и поддержка выгоднее на 25%</h3>
+            <p>SEO, контекстная реклама, поддержка и сопровождение сайта по выгодной цене при заказе комплекса услуг.</p>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- Модальное окно для заказа баннеров -->
+<div class="modal-overlay" id="bannerModalOverlay">
+    <div class="modal">
+        <button class="close-modal" id="closeBannerModal">&times;</button>
+        <h2>Заказать рекламные баннеры</h2>
+        <form id="bannerOrderForm">
+            <div class="form-group">
+                <label for="banner-name">Ваше имя *</label>
+                <input type="text" id="banner-name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="banner-email">Email *</label>
+                <input type="email" id="banner-email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="banner-type">Тип баннера *</label>
+                <select id="banner-type" name="banner-type" required>
+                    <option value="" disabled selected>Выберите тип баннера</option>
+                    <option value="468x60">468x60 px (стандартный)</option>
+                    <option value="728x90">728x90 px (leaderboard)</option>
+                    <option value="300x250">300x250 px (средний прямоугольник)</option>
+                    <option value="300x600">300x600 px (полустраничный)</option>
+                    <option value="160x600">160x600 px (широкий скидочный)</option>
+                    <option value="custom">Нестандартный размер</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="banner-quantity">Количество баннеров</label>
+                <input type="number" id="banner-quantity" name="quantity" min="1" max="10" value="1">
+            </div>
+
+            <div class="form-group">
+                <label for="banner-deadline">Сроки выполнения</label>
+                <select id="banner-deadline" name="deadline">
+                    <option value="3">3 дня (срочно)</option>
+                    <option value="5" selected>5 дней (стандартно)</option>
+                    <option value="7">7 дней</option>
+                    <option value="10">10 дней</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="banner-message">Дополнительные пожелания</label>
+                <textarea id="banner-message" name="message" placeholder="Опишите стиль, цвета, текст, который должен быть на баннере..."></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Отправить заявку</button>
+        </form>
+    </div>
+</div>
+
+<!-- Подвал -->
+<footer id="contact">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>R-top</h3>
+                <p>Веб-разработка и продвижение в интернет. 20 лет опыта в создании и продвижении цифровых решений для бизнеса.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Услуги</h3>
+                <ul>
+                    <li><a href="#services">Разработка сайтов</a></li>
+                    <li><a href="#services">SEO-продвижение</a></li>
+                    <li><a href="#services">Дизайн и брендинг</a></li>
+                    <li><a href="#services">SMM и реклама</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Контакты</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +7 (999) 123-45-67</li>
+                    <li><i class="fas fa-envelope"></i> info@r-top.ru</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Москва, ул. Примерная, д. 10</li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Быстрая связь</h3>
+                <p>Есть вопрос или хотите заказать услугу? Оставьте заявку, и мы свяжемся с вами в ближайшее время.</p>
+                <button class="cta-button" id="openModalFooter">Оставить заявку</button>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2023 R-top. Все права защищены.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Модальное окно -->
+<div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+        <button class="close-modal" id="closeModal">&times;</button>
+        <h2>Заказать услугу</h2>
+        <form id="serviceForm">
+            <div class="form-group">
+                <label for="name">Ваше имя *</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Телефон *</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+            </div>
+
+            <div class="form-group">
+                <label for="service">Интересующая услуга *</label>
+                <select id="service" name="service" required>
+                    <option value="" disabled selected>Выберите услугу</option>
+                    <option value="Разработка сайта">Разработка сайта</option>
+                    <option value="SEO-продвижение">SEO-продвижение</option>
+                    <option value="Дизайн и брендинг">Дизайн и брендинг</option>
+                    <option value="SMM и реклама">SMM и реклама</option>
+                    <option value="Техническая поддержка">Техническая поддержка</option>
+                    <option value="Экспресс-разработка на Tilda">Экспресс-разработка на Tilda</option>
+                    <option value="Комплексное продвижение">Комплексное продвижение</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Дополнительная информация</label>
+                <textarea id="message" name="message" placeholder="Опишите ваш проект или задайте вопрос"></textarea>
+            </div>
+
+            <button style="margin-top: 12px;" type="submit" class="submit-btn">Отправить заявку</button>
+        </form>
+    </div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/modal.js"></script>
+<script src="js/faq.js"></script>
+</body>
+</html>

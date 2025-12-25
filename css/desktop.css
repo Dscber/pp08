@@ -1,0 +1,21 @@
+/* Десктоп - скрываем бургер меню */
+@media (min-width: 993px) {
+    .mobile-menu-btn {
+        display: none;
+    }
+
+    .mobile-nav {
+        display: none;
+    }
+
+    .nav-links {
+        display: flex;
+    }
+}
+
+/* Десктопные стили для баннеров */
+@media (min-width: 993px) {
+    .banner-468x60, .banner-728x90 {
+        transform: scale(1);
+    }
+}
